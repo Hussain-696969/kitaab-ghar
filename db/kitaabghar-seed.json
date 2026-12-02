@@ -1,0 +1,15 @@
+{
+  "users": [
+    { "_id": "6750000000000000000000a1", "name": "Admin Kitaab Ghar", "email": "admin@kitaabghar.com", "password": "Admin@123", "phone": "03001234567", "city": "Karachi", "role": "admin" },
+    { "_id": "6750000000000000000000a2", "name": "Ali Raza", "email": "ali@example.com", "password": "Student@123", "phone": "03111234567", "city": "Sukkur", "role": "student" },
+    { "_id": "6750000000000000000000a3", "name": "Sara Khan", "email": "sara@example.com", "password": "Student@123", "phone": "03211234567", "city": "Lahore", "role": "student" }
+  ],
+  "books": [
+    { "_id": "6750000000000000000000b1", "title": "Introduction to Algorithms", "author": "Thomas H. Cormen", "subject": "Computer Science", "condition": "Good", "price": 1500, "description": "Third edition, some highlighting in chapters 1 to 4.", "cover": "💻", "seller": "6750000000000000000000a2", "status": "available" },
+    { "_id": "6750000000000000000000b2", "title": "Engineering Mechanics", "author": "R.C. Hibbeler", "subject": "Engineering", "condition": "Like New", "price": 1200, "description": "Clean copy, no marks.", "cover": "⚙️", "seller": "6750000000000000000000a3", "status": "available" },
+    { "_id": "6750000000000000000000b3", "title": "Principles of Accounting", "author": "Horngren", "subject": "Commerce", "condition": "Fair", "price": 700, "description": "Cover is worn but all pages intact.", "cover": "📊", "seller": "6750000000000000000000a2", "status": "available" },
+    { "_id": "6750000000000000000000b4", "title": "Gray's Anatomy", "author": "Henry Gray", "subject": "Medical", "condition": "Good", "price": 2500, "description": "Latest edition, useful for MBBS first year.", "cover": "🩺", "seller": "6750000000000000000000a3", "status": "available" },
+    { "_id": "6750000000000000000000b5", "title": "Tafheem-ul-Quran (Vol. 1)", "author": "Syed Abul Ala Maududi", "subject": "Islamic Studies", "condition": "New", "price": 900, "description": "Brand new, never opened.", "cover": "📖", "seller": "6750000000000000000000a2", "status": "available" },
+    { "_id": "6750000000000000000000b6", "title": "Clean Code", "author": "Robert C. Martin", "subject": "Computer Science", "condition": "Like New", "price": 1100, "description": "Read once, very clean.", "cover": "🧑‍💻", "seller": "6750000000000000000000a3", "status": "available" }
+  ]
+}
